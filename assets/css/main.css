@@ -8601,3 +8601,16 @@ input, select, textarea {
 			#wrapper.divided > .invert:first-child {
 				box-shadow: none !important;
 			}
+
+#collabs .collab-logo {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: 160px !important;
+  margin: 0 auto 1em;
+  object-fit: contain;   /* logos: show everything, no cropping */
+}
+
+#collabs .collab-logo.photo {
+  object-fit: cover;     /* field photo: fill the box, crop edges */
+}
